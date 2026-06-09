@@ -1,0 +1,38 @@
+# =========================
+# Yocto build output
+# =========================
+build/
+tmp/
+sstate-cache/
+downloads/
+*.swp
+*.lock
+
+# =========================
+# Eclipse / IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# logs
+# =========================
+*.log
+
+# =========================
+# optional: artifacts (usually huge)
+# =========================
+*.tar.*
+*.ext4
+*.wic
+*.bin
+*.sdcard
+*.raw
+
+# =========================
+# keep meta layers OUT of git if they are upstream clones
+# (uncomment ONLY if you do NOT want to track them)
+# =========================
+# poky/
+# meta-openembedded/
+# meta-st-stm32mp/
